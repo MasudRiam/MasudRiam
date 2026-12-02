@@ -13,9 +13,3 @@ I'm currently building a multi-vendor e-commerce platform — with a Laravel API
 - 🤝 Looking to collaborate on full-stack projects and open-source tooling
 - ⚙️ Zero-cost deployment pipeline: Neon → Render → Vercel
 - 📫 Reach me at [masudp.riam@gmail.com](mailto:masudp.riam@gmail.com)
-
-## Language
-
-<div align="center">
-
-</div>
