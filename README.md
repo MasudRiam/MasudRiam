@@ -18,6 +18,4 @@ I'm currently building a multi-vendor e-commerce platform — with a Laravel API
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats-phi-two-55.vercel.app/api/top-langs/?username=MasudRiam&layout=compact&hide_border=true&theme=default&langs_count=6)
-
 </div>
